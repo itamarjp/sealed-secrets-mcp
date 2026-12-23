@@ -22,7 +22,7 @@ concurrency:
 env:
   KUBESEAL_VERSION: 0.41.2
   STATICCHECK_VERSION: 2026.2.2
-  GOVULNCHECK_VERSION: v1.9.0
+  GOVULNCHECK_VERSION: v1.11.0
   # Statement coverage below this fails CI. Raise it as tests are added.
   MIN_COVERAGE: "80"
   # Use the toolchain setup-go installed; never download another one.
